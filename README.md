@@ -1,4 +1,4 @@
-# 你好，我是 stationary front 👋
+# 你好，我是 Stationary front 👋
 
 > 把真实场景里的问题，做成清晰、可靠、可用的软件。
 
